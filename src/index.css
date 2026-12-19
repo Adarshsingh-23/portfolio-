@@ -1,98 +1,35 @@
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+
+:root {
+  font-family: 'DM Sans', system-ui, sans-serif;
+  color: #d4dce8;
+  background: #07101f;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --ink: #d8dfeb;
+  --muted: #8290a7;
+  --green: #55cfe0;
+  --lime: #55cfe0;
+  --cream: #07101f;
+  --line: rgba(105, 160, 184, .16);
 }
 
-html {
-  scroll-behavior: smooth;
-}
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
 
 body {
-  font-family: Arial, sans-serif;
-  background: #0f172a;
-  color: white;
-}
-
-nav {
-  height: 70px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 0 8%;
-  border-bottom: 1px solid #1e293b;
-}
-
-nav h2 {
-  font-size: 24px;
-}
-
-nav div {
-  display: flex;
-  gap: 25px;
-}
-
-nav a {
-  color: #cbd5e1;
-  text-decoration: none;
-}
-
-nav a:hover {
-  color: white;
-}
-
-section {
+  margin: 0;
+  min-width: 320px;
   min-height: 100vh;
-  padding: 100px 8%;
+  background: var(--cream);
 }
 
-#home {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-}
+body, button, a { font-family: 'DM Sans', system-ui, sans-serif; }
 
-#home h1 {
-  font-size: 60px;
-  margin: 10px 0;
-}
+a { color: inherit; }
 
-#home h2 {
-  color: #38bdf8;
-  margin-bottom: 20px;
-}
+button, a { -webkit-tap-highlight-color: transparent; }
 
-#home p {
-  max-width: 600px;
-  line-height: 1.7;
-  color: #cbd5e1;
-}
-
-button {
-  width: fit-content;
-  margin-top: 30px;
-  padding: 14px 24px;
-  border: none;
-  border-radius: 8px;
-  cursor: pointer;
-  font-size: 16px;
-}
-
-#about,
-#skills,
-#projects,
-#contact {
-  border-top: 1px solid #1e293b;
-}
-
-section h2 {
-  font-size: 40px;
-  margin-bottom: 30px;
-}
-
-#projects div {
-  max-width: 500px;
-  padding: 25px;
-  border: 1px solid #334155;
-  border-radius: 12px;
-}
+::selection { background: rgba(85, 207, 224, .24); color: #e8f0f7; }
