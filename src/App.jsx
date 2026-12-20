@@ -66,7 +66,7 @@ function App() {
               </article>
             </ResumeSection>
 
-            <ResumeSection number="03" title="Featured Project" className="resume-project-section">
+            <ResumeSection number="03" title="Featured Projects" className="resume-project-section">
               <article className="resume-entry project-entry">
                 <span className="resume-entry-mark">01</span>
                 <div>
@@ -82,6 +82,25 @@ function App() {
                   </ul>
                   <div className="resume-tags">
                     <span>React</span><span>Node.js</span><span>MongoDB</span>
+                  </div>
+                </div>
+              </article>
+
+              <article className="resume-entry project-entry">
+                <span className="resume-entry-mark">02</span>
+                <div>
+                  <h3>SupportMind AI</h3>
+                  <p>
+                    An AI-powered customer support assistant designed to help users
+                    get quick answers and improve the support experience.
+                  </p>
+                  <ul className="resume-bullets">
+                    <li>AI-assisted answers to common questions</li>
+                    <li>Clear, conversational support interface</li>
+                    <li>Fast access to helpful support information</li>
+                  </ul>
+                  <div className="resume-tags">
+                    <span>React</span><span>Node.js</span><span>AI API</span>
                   </div>
                 </div>
               </article>

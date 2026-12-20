@@ -1251,6 +1251,11 @@ footer { background: #07101f; border-top: 1px solid rgba(255, 255, 255, .04); }
 .resume-entry p { margin: 0 0 4px; color: #8d9cb0; font-size: 10px; line-height: 1.65; }
 .resume-entry small { color: #718198; font-size: 9px; }
 .project-entry .resume-entry-mark { background: rgba(85, 207, 224, .06); }
+.project-entry + .project-entry {
+  margin-top: 18px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
 .resume-bullets { display: grid; gap: 5px; margin: 11px 0; padding-left: 15px; color: #8d9cb0; font-size: 9px; }
 .resume-bullets li::marker { color: #68bdc8; }
 .resume-tags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 11px; }
