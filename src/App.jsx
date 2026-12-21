@@ -3,8 +3,10 @@ import profilePhoto from './assets/profile.jpg'
 
 const skillGroups = [
   { title: 'Frontend', items: ['React', 'JavaScript', 'HTML', 'CSS'] },
-  { title: 'Backend', items: ['Node.js', 'REST APIs', 'MongoDB'] },
-  { title: 'Programming', items: ['Python', 'C++', 'Git'] },
+  { title: 'Backend', items: ['Node.js', 'REST APIs','Vite'] },
+  {title: 'Database', items: ['MongoDB', 'mySql']},
+  { title: 'Programming', items: ['Python', 'C++', 'C','Java'] },
+  {title: "Tools", items: ['Git', 'GitHub', 'VSCode', 'Postman']},
 ]
 
 function ResumeSection({ number, title, children, className = '' }) {
@@ -41,8 +43,9 @@ function App() {
 
           <div className="resume-contacts">
             <a href="tel:+918577868043"><span>☎</span> +91 85778 68043</a>
+            <a href="email:adarshsingh929@email.com"><span>✉</span> adarshsingh929@email.com</a>
             <a href="#contact"><span>✉</span> Get in touch</a>
-            <p><span>⌖</span> India · IST (UTC +5:30)</p>
+            <p><span>⌖</span> India ·)</p>
           </div>
         </header>
 
@@ -100,7 +103,7 @@ function App() {
                     <li>Fast access to helpful support information</li>
                   </ul>
                   <div className="resume-tags">
-                    <span>React</span><span>Node.js</span><span>AI API</span>
+                    <span>React</span><span>Node.js</span><span>AI API</span><span>Python</span><span>MongoDB</span>
                   </div>
                 </div>
               </article>
